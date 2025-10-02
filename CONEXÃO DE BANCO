@@ -1,0 +1,12 @@
+<?php
+$host = 'localhost';
+$user = 'root';
+$pass = 'sua_senha';
+$dbname = 'data_pesquisa';
+
+$conn = new mysqli($host, $user, $pass, $dbname);
+
+if ($conn->connect_error) {
+    die("Erro na conexão: " . $conn->connect_error);
+}
+?>
